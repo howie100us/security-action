@@ -5,6 +5,8 @@ on:
       - opened
 jobs:
   assign-label:
+    permissions: # least privilege permissions
+      issues: write # only need write access to issues
     runs-on: ubuntu-latest
     steps:
       - name: Assign label
